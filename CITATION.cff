@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the original GLFT paper and this repository."
+title: "GLFT Market Making"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - name: "GLFT Market Making contributors"
+preferred-citation:
+  type: article
+  title: "Dealing with the Inventory Risk: A solution to the market making problem"
+  authors:
+    - family-names: "Guéant"
+      given-names: "Olivier"
+    - family-names: "Lehalle"
+      given-names: "Charles-Albert"
+    - family-names: "Fernandez-Tapia"
+      given-names: "Joaquin"
+  journal: "Mathematics and Financial Economics"
+  volume: 7
+  pages: 477-507
+  year: 2013
+  doi: "10.1007/s11579-012-0087-0"
+
